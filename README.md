@@ -1,6 +1,6 @@
 # AlyaExtractor 🔥
 
-The stream-extraction engine that powers [Alya](https://github.com/rajendra7169/alya)'s
+The stream-extraction engine that powers [Alya](https://github.com/riynkkazis/alya)'s
 online music playback.
 
 ## What it does
