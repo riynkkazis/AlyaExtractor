@@ -1,0 +1,12 @@
+AlyaExtractor
+Copyright (C) 2026 Riyank Azis
+
+This library is a copy of the stream extractor used by the Metrolist music
+app (https://github.com/MetrolistGroup/Metrolist), which is built on
+PipePipe Extractor by InfinityLoop1308
+(https://github.com/InfinityLoop1308/PipePipeExtractor), itself a fork of
+NewPipe Extractor by Team NewPipe
+(https://github.com/TeamNewPipe/NewPipeExtractor).
+
+All of these are free software under the GNU General Public License v3.0.
+The original copyright notices in the source files are kept unchanged.
